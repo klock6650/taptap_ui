@@ -1,0 +1,19 @@
+# 引擎内部目录，不上传
+engine-docs/
+examples/
+templates/
+urhox-libs/
+schemas/
+prompts/
+.claude/
+.emmylua/
+.project/
+.tmp/
+.build/
+dist/
+logs/
+lua-tools/
+
+# 系统文件
+.DS_Store
+*.swp
